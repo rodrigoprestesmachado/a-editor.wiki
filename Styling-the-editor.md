@@ -37,4 +37,4 @@ The editor has some classes to style from out side the editor: ```.textEditor```
         margin: 0 auto;
     }
 ```
-As you can see, you need to use ```a-editor /deep/``` to select the class inside the editor. Is you want to style the buttons you can use ```a-editor /deep/ button``` or ```a-editor /deep/ select```.
+As you can see, you need to use ```a-editor /deep/``` to select the class inside the editor. If you want to style the html elements like buttons or select, you can use the selectors: ```a-editor /deep/ button``` or ```a-editor /deep/ select```.
