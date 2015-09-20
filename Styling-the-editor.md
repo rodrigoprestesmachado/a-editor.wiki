@@ -1,10 +1,6 @@
 #Style out side the editor
 
-The editor has some classes to style from out side the editor: .textEditor, .textArea, 
-.menu. The .textEditor class, controls the area occuped by the editor in the page. 
-The .textArea class, controls the styte of text area. The class .menu, controls the 
-style of the menu. So, you can use these classes to change the style of the editor, 
-for example:
+The editor has some classes to style from out side the editor: ```.textEditor```, ```.textArea```, ```.menu```. The ```.textEditor``` class, controls the area occupied by the editor in the page. The ```.textArea``` class, controls the style of text area. The class ```.menu```, controls the style of the menu. So, you can use these classes to change the style of the editor, for example:
 
 ```css 
     a-editor /deep/ .textEditor {
@@ -41,5 +37,4 @@ for example:
         margin: 0 auto;
     }
 ```
-As you can see, you need to use ```a-editor /deep/``` to select the class inside
-the editor.
+As you can see, you need to use ```a-editor /deep/``` to select the class inside the editor. Is you want to style the buttons you can use ```a-editor /deep/ button``` or ```a-editor /deep/ select```.
