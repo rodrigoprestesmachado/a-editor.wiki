@@ -1,6 +1,12 @@
 #Style outside the editor
 
-**Note:** _Tested in Chrome (45.0.2454.101 for OSX)_
+
+***
+
+**Note:** _Tested in Chrome (45.0.2454.101 for OSX 10.10.05) and Chromium 45.0.2454.85 for Ubuntu 14.04_
+
+***
+
 
 The editor has some classes to style from out side the editor: ```.textEditor```, ```.textArea```, ```.menu```. The ```.textEditor``` class, controls the area occupied by the editor in the page. The ```.textArea``` class, controls the style of text area. The class ```.menu```, controls the style of the menu. So, you can use these classes to change the style of the editor, for example:
 
